@@ -1,18 +1,18 @@
 class McpCliEnt < Formula
   desc "Context-guardian CLI for MCP servers"
   homepage "https://github.com/EstebanForge/mcp-cli-ent"
-  version "1.5.0"
+  version "1.5.1"
   license "MIT"
 
   if OS.mac?
-    url "https://github.com/EstebanForge/mcp-cli-ent/releases/download/1.5.0/mcp-cli-ent-macos-universal.tar.gz"
-    sha256 "a243e43d3528180128e74c0d6c0103d5005a8d13384371e9ff8d1339b6933f0f"
+    url "https://github.com/EstebanForge/mcp-cli-ent/releases/download/1.5.1/mcp-cli-ent-macos-universal.zip"
+    sha256 "91a621bf070909be01bd8d7e07f586fcece274df2b9d464bcbc2043b51ca3749"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/EstebanForge/mcp-cli-ent/releases/download/1.5.0/mcp-cli-ent-linux-amd64.tar.gz"
-    sha256 "c80119fb07a618ecab7709b05b2624e1b36d34e5033743687bd3d0639890e981"
+    url "https://github.com/EstebanForge/mcp-cli-ent/releases/download/1.5.1/mcp-cli-ent-linux-amd64.zip"
+    sha256 "34134364668f66e13709478443a1983078cbc31e51c5f147ebd9cb11e5e15ce5"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/EstebanForge/mcp-cli-ent/releases/download/1.5.0/mcp-cli-ent-linux-arm64.tar.gz"
-    sha256 "b1033b15900c9acef3df0d2126d7f13a7e6c28257e3091ab5579df1c9a851e32"
+    url "https://github.com/EstebanForge/mcp-cli-ent/releases/download/1.5.1/mcp-cli-ent-linux-arm64.zip"
+    sha256 "7eea04facadac6035c6c8aae6e76d1b8721ff3c99999af426f7ca6fc3929a00c"
   end
 
   def install
