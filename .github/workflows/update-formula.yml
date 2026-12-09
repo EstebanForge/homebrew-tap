@@ -26,6 +26,12 @@ on:
         type: string
         default: 'macos-universal,linux-amd64,linux-arm64'
 
+# Every run commits to the same repo; parallel dispatches race the push
+# and the losers die on non-fast-forward.
+concurrency:
+  group: update-formula
+  cancel-in-progress: false
+
 jobs:
   update-formula:
     runs-on: ubuntu-latest
