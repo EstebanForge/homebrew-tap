@@ -16,7 +16,7 @@ on:
         required: true
         type: string
       ext:
-        description: 'Release asset extension: tar.gz (default) or bare for single-binary assets'
+        description: 'Release asset extension: tar.gz (default), zip, or bare for single-binary assets'
         required: false
         type: string
         default: tar.gz
@@ -66,14 +66,16 @@ jobs:
             
             echo "Processing $platform..."
             
-            # tar.gz assets carry the extension; bare single-binary
-            # assets are the file itself.
+            # Extensioned assets carry .${EXT} (tar.gz, zip); bare
+            # single-binary assets are the file itself. Match the url
+            # line on the suffix only so extension migrations (the
+            # formula still carries the old extension) rewrite cleanly.
             if [[ "${EXT}" == "bare" ]]; then
               local filename="${FORMULA}-${suffix}"
               local pattern="${suffix}"
             else
-              local filename="${FORMULA}-${suffix}.tar.gz"
-              local pattern="${suffix}.tar.gz"
+              local filename="${FORMULA}-${suffix}.${EXT}"
+              local pattern="${suffix}[^\"]*"
             fi
             local download_url="https://github.com/${REPO}/releases/download/${TAG}/${filename}"
             
