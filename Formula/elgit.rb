@@ -1,20 +1,20 @@
 class Elgit < Formula
   desc "Git for humans, safely: sw, sync, publish, unpublish, undo, branches"
   homepage "https://github.com/EstebanForge/elgit"
-  version "0.3.1"
+  version "0.3.2"
   license "MIT"
 
   # sha256 placeholders: the update-formula workflow rewrites url and sha256
   # on the release dispatch. Do not install before that runs.
   if OS.mac?
-    url "https://github.com/EstebanForge/elgit/releases/download/0.3.1/elgit-macos-universal.tar.gz"
-    sha256 "2786a5fd180c3a1ab35f97852105906867a2a055dbabdea37d8fc9eaf0b4fe3f"
+    url "https://github.com/EstebanForge/elgit/releases/download/0.3.2/elgit-macos-universal.zip"
+    sha256 "dc908cdd4b266cc7595bcc02d3559646a51828b5be4658629a2df2c9d1817b19"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/EstebanForge/elgit/releases/download/0.3.1/elgit-linux-amd64.tar.gz"
-    sha256 "951f74807ff3533950eb5218199c5fc1a59c8283cc0d0183a5e6757ae7ea5abd"
+    url "https://github.com/EstebanForge/elgit/releases/download/0.3.2/elgit-linux-amd64.zip"
+    sha256 "d855accf6d1b5f1b651e40b0ad98804edccfab35a1dd11f81bf2a09253eb2c3b"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/EstebanForge/elgit/releases/download/0.3.1/elgit-linux-arm64.tar.gz"
-    sha256 "6af5952c0e0cc3e40d583b4469fb9e56a06fab05c572569a69f363c27c94772b"
+    url "https://github.com/EstebanForge/elgit/releases/download/0.3.2/elgit-linux-arm64.zip"
+    sha256 "5b5310133d6c7e401ddccde706722581b4f1ad51f776154f745dfc1700da5483"
   end
 
   depends_on "git" => [:recommended, "2.24"]
