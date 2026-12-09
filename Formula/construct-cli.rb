@@ -1,18 +1,18 @@
 class ConstructCli < Formula
   desc "Secure loading program (sandbox) for AI Agents"
   homepage "https://github.com/EstebanForge/construct-cli"
-  version "3.1.0"
+  version "3.1.1"
   license "MIT"
 
   if OS.mac?
-    url "https://github.com/EstebanForge/construct-cli/releases/download/3.1.0/construct-cli-macos-universal.tar.gz"
-    sha256 "e0a9704764569c9044ec2c1b5ed3551d7632a9f9e3fe5e7928616d0a5b7d178b"
+    url "https://github.com/EstebanForge/construct-cli/releases/download/3.1.1/construct-cli-macos-universal.zip"
+    sha256 "923ac2f233c4ac1dcf9c0f7dee56a161b74dce31bfe15c930bbfd314f5d0ab17"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/EstebanForge/construct-cli/releases/download/3.1.0/construct-cli-linux-amd64.tar.gz"
-    sha256 "d4259b2d2f81204d5f50684c4ff868cbac6da497692f7fba2a8346d54b81f03a"
+    url "https://github.com/EstebanForge/construct-cli/releases/download/3.1.1/construct-cli-linux-amd64.zip"
+    sha256 "fb7ce2d37109e6c491e9067e5a28866f45f3bd1305d7a48dd1797b4dc06f0b49"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/EstebanForge/construct-cli/releases/download/3.1.0/construct-cli-linux-arm64.tar.gz"
-    sha256 "b5d5dcb4cafc70024750312af822fa358c3eb7e558294bdac0016adc8fb9ef1f"
+    url "https://github.com/EstebanForge/construct-cli/releases/download/3.1.1/construct-cli-linux-arm64.zip"
+    sha256 "ca1c66e4a9b7767af081433af852877aff5ff8c41e956f33b7529417dc57fa64"
   end
 
   def install
