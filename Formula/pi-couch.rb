@@ -1,18 +1,18 @@
 class PiCouch < Formula
   desc "Phone client for the pi coding agents running on your server"
   homepage "https://github.com/EstebanForge/pi-couch"
-  version "20261214.2"
+  version "20261214.3"
   license "MIT"
 
   if OS.mac?
-    url "https://github.com/EstebanForge/pi-couch/releases/download/20261214.2/pi-couch-macos-universal.zip"
-    sha256 "90c6f5ee0d31d8ebec6902e80d14b04f9ecd785ffbd11cf954bb4a2f404a7a32"
+    url "https://github.com/EstebanForge/pi-couch/releases/download/20261214.3/pi-couch-macos-universal.zip"
+    sha256 "6b86c538313462249a9a3e739873f0491f5dfce034dfee253cf8f3fd73a236b7"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/EstebanForge/pi-couch/releases/download/20261214.2/pi-couch-linux-amd64.zip"
-    sha256 "499b7a97560c2ebf2e25a994d3a1df11ce92a59e9e2aa899bea171e5193b3b0c"
+    url "https://github.com/EstebanForge/pi-couch/releases/download/20261214.3/pi-couch-linux-amd64.zip"
+    sha256 "6fb1cedf30d51dff784ff71772900db95aa85c8540d8087b96c0794f7adc9edb"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/EstebanForge/pi-couch/releases/download/20261214.2/pi-couch-linux-arm64.zip"
-    sha256 "77f880340e9a3de3ff37a3550f0e00e2ea9183edd7b87824f9b04cafb88ce053"
+    url "https://github.com/EstebanForge/pi-couch/releases/download/20261214.3/pi-couch-linux-arm64.zip"
+    sha256 "fc5b9a0a3e31e94d5f41d4fcb7736a131b7278f864a49db77094f1ffd9d831bd"
   end
 
   def install
